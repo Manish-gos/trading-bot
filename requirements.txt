@@ -1,0 +1,9 @@
+yfinance>=0.2.50
+pandas>=2.0
+numpy>=1.24
+requests>=2.31
+certifi
+curl_cffi
+# Optional - only when you switch intraday data to a broker API (see docs/INTRADAY.md):
+# upstox-python-sdk
+# kiteconnect

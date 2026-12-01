@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Generated at runtime
+data/.ca_bundle.pem
+data/nifty*.txt
+reports/
+
+# Secrets - never commit broker tokens/keys
+.env
+*.token
